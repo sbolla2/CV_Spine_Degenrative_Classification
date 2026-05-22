@@ -1,0 +1,7 @@
+# Names: Sahit Bolla and Kelly Lee
+
+## Project Description
+For our final project, we are tackling the RSNA 2024 Lumbar Spine Degenerative Classification competition on Kaggle. The goal is to detect and classify the severity of five degenerative lumbar spine conditions: Left/Right Neural Foraminal Narrowing, Left/Right Subarticular Stenosis, and Spinal Canal Stenosis at each of five intervertebral disc levels (L1/L2 through L5/S1) into three grades: normal/mild, moderate, or severe. Our pipeline consists of four stages: Faster R-CNN for disc-level localization, EfficientNetV2 for feature extraction, a Transformer encoder layer that builds 3D context from tokens concatenated across all three MRI scan orientations (using both positional and orientation-based embeddings), and attention pooling feeding into five parallel MLP heads for the severity classifications. We are sourcing our compute from Google Colab and evaluating with the competition’s official weighted log loss metric, which penalizes missed severe cases more heavily.
+
+## Link to Project Video
+[Lumbar Spine Degenerative Classification](https://northeastern-my.sharepoint.com/:v:/g/personal/bolla_sah_northeastern_edu/IQB-XWzhJSfmT4MJndkjHXn3AccoZ5WgzAyxsX5NwvRLixI?e=xoi4mq&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
